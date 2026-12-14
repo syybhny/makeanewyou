@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#180812">
+    <meta name="description" content="喚醒你的每日穿搭靈感。Clostie 結合氣溫、場合與隨機穿搭推薦，讓每一件衣服重新閃耀。">
+    <title>CLOSTIE｜喚醒你的衣櫥靈感</title>
+    <link rel="icon" href="image/clostie/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="image/clostie/design-assets-v2.png" as="image">
+    <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/clostie.css">
+    <script src="js/vendor/bootstrap.bundle.min.js" defer></script>
+    <script src="js/clostie.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳至主要內容</a>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <filter id="remove-dark" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  .6 1.2 .2 0 -.22"/></filter>
+        <filter id="remove-pink" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -1 -2 -1 0 3"/><feComposite operator="in" in2="SourceAlpha"/></filter>
+      </defs>
+      <symbol id="icon-weather" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 35V14a8 8 0 0 1 16 0v21a15 15 0 1 1-16 0Z"/><path d="M31 18v25m12-28h5m-5 8h5m-5 8h5"/><circle cx="31" cy="47" r="7" fill="currentColor" stroke="none"/></g></symbol>
+      <symbol id="icon-shuffle" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18h8c13 0 16 28 29 28h11m-7-7 7 7-7 7M8 46h8c13 0 16-28 29-28h11m-7-7 7 7-7 7"/></g></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="14" width="46" height="42" rx="5"/><path d="M9 26h46M21 7v14M43 7v14M20 36h3m9 0h3m9 0h1m-25 9h3m9 0h3"/><path d="M46 39c-6 7-7 8-7 10a5 5 0 0 0 10 0c0-2-1-3-3-5Z"/></g></symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icon-apple" viewBox="0 0 24 28"><path fill="currentColor" d="M16.9 4.5C18 3.2 18.7 1.5 18.5 0c-1.6.1-3.4 1.1-4.5 2.4-1 1.1-1.8 2.8-1.5 4.3 1.8.1 3.3-.8 4.4-2.2ZM21 15.1c0-3.3 2.7-4.9 2.8-5-1.5-2.2-3.8-2.5-4.7-2.5-2-.2-3.9 1.2-4.9 1.2s-2.5-1.2-4.2-1.2c-2.2 0-4.3 1.3-5.4 3.2-2.3 4-.6 9.9 1.6 13.1 1.1 1.6 2.3 3.3 4 3.2 1.6-.1 2.2-1 4.2-1s2.6 1 4.3 1c1.8 0 2.9-1.6 3.9-3.2 1.2-1.8 1.7-3.5 1.7-3.6-.1 0-3.3-1.3-3.3-5.2Z" transform="translate(-2)"/></symbol>
+      <symbol id="icon-play" viewBox="0 0 30 34"><path fill="#32d5ec" d="M1 1 18 17 1 33Z"/><path fill="#61e176" d="m1 1 21 12-4 4Z"/><path fill="#ffce45" d="m22 13 7 4-7 4-4-4Z"/><path fill="#ff5576" d="M1 33 18 17l4 4Z"/></symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="header-print header-print-left" aria-hidden="true"></div>
+      <div class="header-print header-print-right" aria-hidden="true"></div>
+      <div class="art-slice header-chain" style="--crop-x:203;--crop-y:0;--crop-w:184;--crop-h:83" aria-hidden="true"></div>
+      <nav class="navbar navbar-expand-md navbar-dark container" aria-label="主要導覽">
+        <a class="navbar-brand d-flex align-items-center" href="#home" aria-label="Clostie 首頁">
+          <span class="art-slice brand-bow" style="--crop-x:62;--crop-y:16;--crop-w:40;--crop-h:33" aria-hidden="true"></span>
+          <span class="brand-name">CLOSTIE</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="開啟導覽選單"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="main-nav">
+          <ul class="navbar-nav ms-auto align-items-md-center">
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#reviews">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="btn nav-download" href="#features">Start Now ♡</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero galaxy" id="home" aria-labelledby="hero-title">
+        <div class="hero-pattern" aria-hidden="true"></div>
+        <div class="art-slice hero-chain" style="--crop-x:0;--crop-y:65;--crop-w:115;--crop-h:308" aria-hidden="true"></div>
+        <div class="art-slice hero-art" style="--crop-x:558;--crop-y:67;--crop-w:466;--crop-h:378" role="img" aria-label="Clostie 橫向數位衣櫥：豹紋外套、黑色上衣、百褶裙與厚底靴，搭配 26°C 台北天氣與約會、通勤、休閒、正式場合推薦"></div>
+        <div class="container position-relative">
+          <div class="hero-content">
+            <h1 class="art-slice hero-wordmark" id="hero-title" style="--crop-x:102;--crop-y:89;--crop-w:367;--crop-h:103"><span class="visually-hidden">CLOSTIE</span></h1>
+            <p class="hero-eyebrow"><span aria-hidden="true">✦</span> 喚醒你的每日穿搭靈感 <span class="eyebrow-divider">｜</span> 最懂你衣櫥的時尚摯友 <span aria-hidden="true">✦</span></p>
+            <div class="hero-intro">
+              <h2>滿櫃衣服卻不知道穿什麼？<br>讓 Clostie 幫你一秒解鎖今日 <em>Look !</em></h2>
+              <p>結合氣溫、場合與既有衣物碰撞新穿法，免買新衣也能天天穿出時尚新高度。</p>
+            </div>
+            <a class="btn glow-button" href="#features">立即體驗靈感碰撞 <span aria-hidden="true">✦</span></a>
+            <p class="hero-social-proof"><span class="rating" aria-label="五星好評">★★★★★</span><span>超過 50,000 位都會女性的日常穿搭首選</span><span class="proof-divider" aria-hidden="true">｜</span><span>已活化超過 1,000,000 件舊衣庫存</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="problem-section pink-section" aria-labelledby="problem-title">
+        <svg class="section-wave wave-top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 78C130-36 341 1 650 13S1150 33 1440 1V80H0Z"/></svg>
+        <div class="container position-relative">
+          <h2 class="section-heading lined-heading" id="problem-title"><span>✦</span>你是否也陷入了「衣櫥循環焦慮」？<span>✦</span></h2>
+          <div class="row g-4 problem-grid">
+            <div class="col-md-4"><article class="problem-card"><div class="art-slice problem-photo" style="--crop-x:56;--crop-y:510;--crop-w:290;--crop-h:113" role="img" aria-label="衣櫥前的復古鬧鐘與成排衣服"></div><div class="problem-copy"><h3>早晨猶豫 20 分鐘</h3><p>換了三套都不滿意，<br>還是穿了同一套？</p></div></article></div>
+            <div class="col-md-4"><article class="problem-card"><div class="art-slice problem-photo" style="--crop-x:376;--crop-y:510;--crop-w:286;--crop-h:113" role="img" aria-label="重複堆疊的粉紅色與黑色購物袋"></div><div class="problem-copy"><h3>盲目購物與重複堆疊</h3><p>買回來才發現，<br>手邊早有相似單品？</p></div></article></div>
+            <div class="col-md-4"><article class="problem-card"><div class="art-slice problem-photo" style="--crop-x:693;--crop-y:510;--crop-w:279;--crop-h:113" role="img" aria-label="吊掛在衣櫥裡、尚待重新搭配的衣服"></div><div class="problem-copy"><h3>90% 的衣物躺在冷宮</h3><p>不知道怎麼搭配，<br>只好讓它們沉睡？</p></div></article></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-section pink-section" id="features" aria-labelledby="features-title">
+        <svg class="feature-swoosh" viewBox="0 0 1440 350" preserveAspectRatio="none" aria-hidden="true"><path d="M0 63C202-44 473 28 750 32S1213 55 1440 0V302C1112 381 433 207 0 350Z" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.7)" stroke-width="2"/></svg>
+        <div class="feature-print" aria-hidden="true"></div>
+        <div class="art-slice feature-phone" style="--crop-x:24;--crop-y:733;--crop-w:401;--crop-h:200" role="img" aria-label="Clostie 衣櫥依全部、上衣、下身、外套與洋裝分類，點選粉色隨機按鈕碰撞新的穿搭靈感"></div>
+        <div class="art-slice feature-bow" style="--crop-x:920;--crop-y:895;--crop-w:104;--crop-h:94" aria-hidden="true"></div>
+        <div class="container position-relative">
+          <div class="feature-content ms-md-auto">
+            <h2 class="section-heading" id="features-title"><span class="heading-spark" aria-hidden="true">✦</span> 三大智慧功能，把你的衣櫥變成靈感伸展台 <span class="heading-spark" aria-hidden="true">✦</span></h2>
+            <div class="row g-0 feature-grid">
+              <div class="col-4 feature-item"><div class="feature-icon"><svg aria-hidden="true"><use href="#icon-weather"/></svg></div><h3>氣溫 × 場合<br>智慧推薦</h3></div>
+              <div class="col-4 feature-item"><div class="feature-icon"><svg aria-hidden="true"><use href="#icon-shuffle"/></svg></div><h3>隨機碰撞<br>穿搭靈感</h3></div>
+              <div class="col-4 feature-item"><div class="feature-icon"><svg aria-hidden="true"><use href="#icon-calendar"/></svg></div><h3>膠囊衣櫥<br>穿搭日曆</h3></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews-section pink-section" id="reviews" aria-labelledby="reviews-title">
+        <svg class="section-wave wave-top" viewBox="0 0 1440 65" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C164-46 310 43 624 10S1151 3 1440 35V65H0Z"/></svg>
+        <div class="container position-relative">
+          <h2 class="section-heading" id="reviews-title"><span class="heading-spark" aria-hidden="true">✦</span> 她們的衣櫥，因為 Clostie 重新有了靈魂！ <span class="heading-spark" aria-hidden="true">✦</span></h2>
+          <div class="review-slider" role="region" aria-roledescription="輪播" aria-label="使用者穿搭評價">
+            <div class="review-track" id="review-track" aria-live="polite">
+              <article class="review-card" aria-label="Emma 的評價"><div class="art-slice review-photo" style="--crop-x:77;--crop-y:995;--crop-w:275;--crop-h:121" role="img" aria-label="豹紋外套與黑色鍊帶手袋的穿搭"></div><div class="review-quote"><span class="rating" aria-label="五星好評">★★★★★</span><blockquote>「以前每天都在選衣服，<br>現在超有靈感！」</blockquote><p>Emma</p></div></article>
+              <article class="review-card" aria-label="Ivy 的評價"><div class="art-slice review-photo" style="--crop-x:371;--crop-y:995;--crop-w:282;--crop-h:121" role="img" aria-label="黑色背心與格紋百褶裙的穿搭"></div><div class="review-quote"><span class="rating" aria-label="五星好評">★★★★★</span><blockquote>「隨機推薦超好玩，<br>每天都想打開！」</blockquote><p>Ivy</p></div></article>
+              <article class="review-card" aria-label="Sophia 的評價"><div class="art-slice review-photo" style="--crop-x:673;--crop-y:995;--crop-w:274;--crop-h:121" role="img" aria-label="格紋裙與黑色肩背包的穿搭"></div><div class="review-quote"><span class="rating" aria-label="五星好評">★★★★★</span><blockquote>「省錢又環保，<br>穿搭更多變化！」</blockquote><p>Sophia</p></div></article>
+            </div>
+          </div>
+          <button class="review-arrow review-prev" type="button" aria-label="上一則評價" aria-controls="review-track"><svg aria-hidden="true"><use href="#icon-chevron"/></svg></button>
+          <button class="review-arrow review-next" type="button" aria-label="下一則評價" aria-controls="review-track"><svg aria-hidden="true"><use href="#icon-chevron"/></svg></button>
+          <p class="visually-hidden" id="review-status" role="status"></p>
+        </div>
+      </section>
+
+      <section class="faq-section pink-section" id="faq" aria-labelledby="faq-title">
+        <svg class="section-wave faq-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4C231 76 440 18 720 15S1129 66 1440 0V60H0Z"/></svg>
+        <div class="faq-pattern" aria-hidden="true"></div>
+        <div class="container position-relative">
+          <h2 class="section-heading" id="faq-title">常見問題與 Clostie 的永續承諾 <span class="heading-spark" aria-hidden="true">✦</span></h2>
+          <div class="row align-items-center">
+            <div class="col-md-5 manifesto-wrap"><p class="manifesto" lang="en">Fashion <span aria-hidden="true">✦</span><br><small>for a Better Tomorrow <em aria-hidden="true">♡</em></small></p></div>
+            <div class="col-md-7">
+              <div class="accordion faq-accordion" id="faq-accordion">
+                <div class="accordion-item">
+                  <h3 class="accordion-header" id="faq-heading-1"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-answer-1" aria-expanded="false" aria-controls="faq-answer-1">建立數位衣櫥會很麻煩嗎？<span class="faq-plus" aria-hidden="true"></span></button></h3>
+                  <div id="faq-answer-1" class="accordion-collapse collapse" aria-labelledby="faq-heading-1" data-bs-parent="#faq-accordion"><div class="accordion-body">從你最常穿的幾件衣服開始就好！拍下衣物、依類別整理，就能慢慢建立專屬的數位衣櫥，讓每天的穿搭更輕鬆。</div></div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header" id="faq-heading-2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-answer-2" aria-expanded="false" aria-controls="faq-answer-2">Clostie 是免費的嗎？<span class="faq-plus" aria-hidden="true"></span></button></h3>
+                  <div id="faq-answer-2" class="accordion-collapse collapse" aria-labelledby="faq-heading-2" data-bs-parent="#faq-accordion"><div class="accordion-body">Clostie 預計提供免費的基礎衣櫥管理與穿搭靈感功能。詳細功能與方案，將於 App 正式上線時公布。</div></div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header" id="faq-heading-3"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-answer-3" aria-expanded="false" aria-controls="faq-answer-3">什麼是永續時尚？<span class="faq-plus" aria-hidden="true"></span></button></h3>
+                  <div id="faq-answer-3" class="accordion-collapse collapse" aria-labelledby="faq-heading-3" data-bs-parent="#faq-accordion"><div class="accordion-body">永續時尚可以從珍惜已擁有的衣物開始。透過重新搭配、增加每件衣服的穿著次數，減少衝動購物，讓風格與對環境的心意一起延續。</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="download-section galaxy" id="download" aria-labelledby="download-title">
+        <svg class="download-wave" viewBox="0 0 1440 55" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V24C1110-20 587 68 0 0Z"/></svg>
+        <div class="container position-relative">
+          <div class="row align-items-center download-row">
+            <div class="col-lg-2 download-bow-wrap"><div class="art-slice download-bow" style="--crop-x:63;--crop-y:1338;--crop-w:136;--crop-h:99" aria-hidden="true"></div></div>
+            <div class="col-lg-6 download-copy"><h2 id="download-title">準備好喚醒你的衣櫥靈感了嗎？</h2><p>現在下載 Clostie，免費領取早晨 10 分鐘速搭指南！</p></div>
+            <div class="col-lg-4 store-links d-flex justify-content-center justify-content-lg-end gap-3">
+              <button class="store-badge" type="button" data-bs-toggle="modal" data-bs-target="#info-modal" data-info="app-store" aria-label="取得 Clostie iOS App 下載資訊"><svg class="store-icon apple-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span><small>Download on the</small><strong>App Store</strong></span></button>
+              <button class="store-badge" type="button" data-bs-toggle="modal" data-bs-target="#info-modal" data-info="google-play" aria-label="取得 Clostie Android App 下載資訊"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span><small>GET IT ON</small><strong>Google Play</strong></span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container d-flex align-items-center justify-content-between flex-wrap">
+        <div class="footer-brand"><a class="footer-love" href="#home" aria-label="Clostie 回到頂端"><span class="brand-name">CLOSTIE</span><span class="footer-heart" aria-hidden="true">♡</span></a><p>衣櫥摯友 Clostie — 喚醒你的每日穿搭靈感。</p></div>
+        <nav class="footer-links" aria-label="網站資訊"><button type="button" data-bs-toggle="modal" data-bs-target="#info-modal" data-info="privacy">隱私權政策</button><button type="button" data-bs-toggle="modal" data-bs-target="#info-modal" data-info="terms">服務條款</button><button type="button" data-bs-toggle="modal" data-bs-target="#info-modal" data-info="contact">聯絡我們</button></nav>
+        <p class="footer-copyright">© 2026 Clostie Inc. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <div class="modal fade" id="info-modal" tabindex="-1" aria-labelledby="info-modal-title" aria-describedby="info-modal-description" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title fs-5" id="info-modal-title">與 Clostie 一起閃耀</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉"></button></div><div class="modal-body"><span class="modal-spark" aria-hidden="true">✦</span><p id="info-modal-description"></p></div><div class="modal-footer"><button type="button" class="btn modal-dismiss" data-bs-dismiss="modal">我知道了 ♡</button></div></div></div>
+    </div>
+  </body>
+</html>
