@@ -10,6 +10,14 @@ import {
 } from '../src/utils/imageSource';
 
 describe('editable system wardrobe', () => {
+  it('matches GitHub Pages filenames when macOS uses decomposed accented characters', () => {
+    expect(normalizeImageSource('/assets/Pull e\u0301paules de\u0301nude\u0301es.jpg')).toBe(
+      '/assets/Pull épaules dénudées.jpg',
+    );
+    expect(
+      resolveImageSource('/assets/Pull e\u0301paules de\u0301nude\u0301es.jpg', '/makeanewyou/'),
+    ).toBe('/makeanewyou/assets/Pull épaules dénudées.jpg');
+  });
   it('resolves photos under the GitHub Pages directory while preserving stored paths', () => {
     expect(resolveImageSource('public/assets/Fur-lined jacket.jpg', '/makeanewyou/')).toBe(
       '/makeanewyou/assets/Furjacket.jpg',

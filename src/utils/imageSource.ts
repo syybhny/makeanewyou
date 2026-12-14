@@ -17,7 +17,9 @@ export function normalizeImageSource(value: string): string {
     '/assets/Material_ Made from 100% polyester; the faux fur….jpg': '/assets/Material_gray.jpg',
     '/assets/<3 juicy couture bag <3.jpg': '/assets/juicycouture.jpg',
   };
-  return renamedAssets[url] ?? url;
+  const resolved = renamedAssets[url] ?? url;
+  // Git stores accented macOS filenames as NFC; Pages serves files case-sensitively on Linux.
+  return resolved.startsWith('/assets/') ? resolved.normalize('NFC') : resolved;
 }
 
 /** Keep stored paths portable and add the deployment directory only when rendering. */
