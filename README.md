@@ -113,6 +113,8 @@ git push origin main
 
 GitHub Pages 使用 GitHub Actions 作為發布來源。推送到 `main` 後，`.github/workflows/deploy.yml` 會自動安裝依賴、執行單元測試、建置並部署 `dist/`；可在儲存庫的 Actions 頁確認發布結果。日後修改標題、字體或預設衣物，提交並推送後即可更新網站。
 
+建置與發布分為兩個工作，先完成上傳，再確認本次建置檔已能查詢到，才開始發布；若 GitHub 暫時查不到剛上傳的檔案，會每 5 秒重試確認，最多 6 次。
+
 工作流程會從 Pages 設定取得子目錄，透過 `VITE_BASE_PATH` 設定建置網址；衣物、品牌圖片與背景均支援 `/makeanewyou/` 路徑。本機開發維持根目錄，儲存的衣物圖片路徑不需改動。
 
 若要在本機預覽 Pages 建置：
