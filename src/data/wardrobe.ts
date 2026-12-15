@@ -47,6 +47,15 @@ export const demoWardrobe: ClothingItem[] = [
     createdAt,
   },
         {
+    id: 'wing-jacket',
+    name: '翅膀外套',
+    category: 'outerwear',
+    color: '藍色',
+    image: 'public/assets/_.jpeg',
+    tags: ['warm', 'daily', 'casual', 'school', 'sweet-cool', 'y2k'],
+    createdAt,
+  },
+        {
     id: 'gray-jacket',
     name: '棉外套',
     category: 'outerwear',
@@ -119,7 +128,15 @@ export const demoWardrobe: ClothingItem[] = [
     tags: ['light', 'school', 'daily', 'casual', 'minimal'],
     createdAt,
   },
-
+ {
+    id: 'white-dress',
+    name: '白色洋裝',
+    category: 'dress',
+    color: '白色',
+    image: '/assets/1033013233302050199.jpeg',
+    tags: ['one-piece', 'light', 'date', 'party', 'casual'],
+    createdAt,
+  },
   {
     id: 'black-dress',
     name: '黑色細肩帶洋裝',
@@ -136,6 +153,42 @@ export const demoWardrobe: ClothingItem[] = [
     color: '銀色',
     image: '/assets/1040261213937365185.jpg',
     tags: ['date', 'party', 'daily' ,'sweet-cool', 'y2k'],
+    createdAt,
+  },
+    {
+    id: 'golden-earrings',
+    name: '金花耳環',
+    category: 'accessory',
+    color: '金色',
+    image: 'public/assets/goldearings.jpeg',
+    tags: ['date', 'party', 'daily' ,'sweet-cool', 'y2k', 'casual'],
+    createdAt,
+  },
+      {
+    id: 'golden-necklace',
+    name: '金項鍊',
+    category: 'accessory',
+    color: '金色',
+    image: 'public/assets/goldnecklace.jpeg',
+    tags: ['date', 'party', 'daily' ,'sweet-cool', 'y2k', 'casual'],
+    createdAt,
+  },
+        {
+    id: 'peralnecklace',
+    name: '珍珠項鍊',
+    category: 'accessory',
+    color: '白色',
+    image: 'public/assets/904590275133553100.jpeg',
+    tags: ['date', 'party', 'daily' ,'sweet-cool', 'y2k', 'gyaru'],
+    createdAt,
+  },
+       {
+    id: 'vivinecklace',
+    name: '西太后項鍊',
+    category: 'accessory',
+    color: '銀色',
+    image: 'public/assets/vivi.jpeg',
+    tags: ['date', 'party', 'daily' ,'sweet-cool', 'y2k', 'gyaru'],
     createdAt,
   },
   {
@@ -337,6 +390,16 @@ export const demoWardrobe: ClothingItem[] = [
   createdAt: new Date().toISOString(),
 },
 {
+  id: 'fancybag', // 每件衣物的 id 不可重複
+  name: '爆閃包',
+  category: 'bag',
+  color: '銀色',
+  image: 'public/assets/fancy.jpeg',
+  tags: [ 'date', 'party',  'gyaru', 'y2k' ],
+  createdAt: new Date().toISOString(),
+},
+
+{
   id: 'miumiubag', // 每件衣物的 id 不可重複
   name: '大容量包',
   category: 'bag',
@@ -382,6 +445,51 @@ export const demoWardrobe: ClothingItem[] = [
   createdAt: new Date().toISOString(),
 },
 {
+  id: 'wingpants', // 每件衣物的 id 不可重複
+  name: '翅膀褲',
+  category: 'bottom',
+  color: '灰色',
+  image: 'public/assets/wings.jpeg',
+  tags: [  'daily', 'casual', 'school',  'minimal', 'sweet-cool', 'y2k'],
+  createdAt: new Date().toISOString(),
+},
+{
+  id: 'dancepants', // 每件衣物的 id 不可重複
+  name: '舞蹈寬褲',
+  category: 'bottom',
+  color: '黑色',
+  image: 'public/assets/1.jpeg',
+  tags: [  'daily', 'casual', 'school',  'minimal', 'sweet-cool', ],
+  createdAt: new Date().toISOString(),
+},
+{
+  id: 'usapants', // 每件衣物的 id 不可重複
+  name: 'usa短褲',
+  category: 'bottom',
+  color: '藍色',
+  image: 'public/assets/1096204365552557196.jpeg',
+  tags: [  'daily', 'casual', 'school',  'minimal', 'sweet-cool', 'y2k'],
+  createdAt: new Date().toISOString(),
+},
+{
+  id: 'romwepants', // 每件衣物的 id 不可重複
+  name: '棉短褲',
+  category: 'bottom',
+  color: '灰色',
+  image: 'public/assets/ROMWE.jpeg',
+  tags: [  'daily', 'casual', 'school',  'minimal', 'sweet-cool', 'y2k'],
+  createdAt: new Date().toISOString(),
+},
+{
+  id: 'adidaspants', // 每件衣物的 id 不可重複
+  name: 'Adidas短褲',
+  category: 'bottom',
+  color: '黑色',
+  image: 'public/assets/1096204365552557196.jpeg',
+  tags: [  'daily', 'casual', 'school',  'minimal', 'sweet-cool', 'y2k'],
+  createdAt: new Date().toISOString(),
+},
+{
   id: 'cotton', // 每件衣物的 id 不可重複
   name: '棉喇叭褲',
   category: 'bottom',
@@ -417,4 +525,23 @@ export const demoWardrobe: ClothingItem[] = [
     tags: ['waterproof', 'warm', 'date', 'party', 'gyaru', 'y2k'],
     createdAt,
   },
+      {
+    id: 'brown-heels',
+    name: '棕色高跟鞋',
+    category: 'shoes',
+    color: '棕色',
+    image: 'public/assets/1124281494506250532.jpeg',
+    tags: [ 'date', 'party', 'gyaru', 'y2k', 'casual', 'daily'],
+    createdAt,
+  },
+      {
+    id: 'balletshoes',
+    name: '芭蕾舞鞋',
+    category: 'shoes',
+    color: '棕色',
+    image: 'public/assets/ballet.jpeg',
+    tags: [ 'date', 'minimal', 'y2k', 'casual', 'daily'],
+    createdAt,
+  },
+
 ];
